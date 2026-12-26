@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Field Notes</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">F.</span>
+      <span class="brand-name">Field Notes.</span>
+    </a>
+    <span class="topbar-meta">BCS504L Report / 2026–27</span>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-label">Report Contents</div>
+      <nav>
+        <a href="index.html"><span class="num">00</span> Overview</a>
+        <a href="about.html"><span class="num">01</span> Preliminaries</a>
+        <a href="about.html#organization"><span class="num">02</span> Organization</a>
+        <a href="weeks.html"><span class="num">03</span> Weekly diary</a>
+        <a href="skills.html"><span class="num">04</span> Technical work</a>
+        <a href="skills.html#outcomes"><span class="num">05</span> Outcomes</a>
+        <a href="weeks.html#conclusion"><span class="num">06</span> Conclusion</a>
+        <a href="contact.html" class="active"><span class="num">07</span> Contact</a>
+      </nav>
+      <div class="sidebar-footer">
+        <span class="dot"></span>
+        <span>G R Yashraj Gowda &middot;<br />4PM24CS044</span>
+      </div>
+    </aside>
+
+    <main class="content">
+      <div class="section-eyebrow">Section 07</div>
+      <h1 class="page-title">Contact</h1>
+      <p class="page-lead">PES Institute of Technology and Management (PESITM), NH 206, Sagar Road, Shivamogga, Karnataka.</p>
+
+      <div class="page-card" style="max-width: 620px;">
+        <form class="field-form" onsubmit="event.preventDefault(); alert('Message submitted (static demo form).');">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your full name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Write your message..." required></textarea>
+
+          <button type="submit" class="btn-forest">Send Message &nearr;</button>
+        </form>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <span>Field Notes / BCS504L Internship Report</span>
+    <span>G R Yashraj Gowda (4PM24CS044) &middot; Dept. of CSE, PESITM, Shivamogga</span>
+  </footer>
+</body>
+</html>
